@@ -1,0 +1,8 @@
+[
+  { "username": "george.tsang@senecacollege.ca", "password": "1234" },
+  { "username": "john@beatles.uk", "password": "1234" },
+  { "username": "paul@beatles.uk", "password": "1234" },
+  { "username": "george@beatles.uk", "password": "1234" },
+  { "username": "ringo@beatles.uk", "password": "1234" },
+  { "username": "mick@rollingstones.uk", "password": "1234" }
+]

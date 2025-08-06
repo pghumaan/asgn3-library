@@ -1,0 +1,15 @@
+<h2>Welcome, {{username}}</h2>
+
+<h3>Your Borrowed Books:</h3>
+
+{{#if borrowedBooks.length}}
+  <ul>
+    {{#each borrowedBooks}}
+      <li>{{Title}} by {{Author}} (ID: {{ID}})</li>
+    {{/each}}
+  </ul>
+{{else}}
+  <p>You haven't borrowed any books yet.</p>
+{{/if}}
+
+<a href="/signout">Sign Out</a>
